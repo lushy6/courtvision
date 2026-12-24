@@ -1,0 +1,1148 @@
+{
+  "schemaVersion": "1.0.0",
+  "engineVersion": "0.3.0",
+  "generatedAt": "2026-11-07T00:00:00.000Z",
+  "gameCount": 60,
+  "games": [
+    {
+      "gameId": "golden-001",
+      "seed": 1,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 1",
+      "periods": 4,
+      "homeScore": 110,
+      "awayScore": 101,
+      "stats": {
+        "resultHash": "3f8ada5142f136a2617a0b2ca0180f7a71c114324e5fda76811264c27151b744",
+        "prngTraceHash": "13341c4a0f7e5a3a0be005a5e0a99f51f22aebb3a76b2a826b53959e66c1a26b",
+        "drawCount": 4764
+      },
+      "full": {
+        "resultHash": "3f8ada5142f136a2617a0b2ca0180f7a71c114324e5fda76811264c27151b744",
+        "prngTraceHash": "13341c4a0f7e5a3a0be005a5e0a99f51f22aebb3a76b2a826b53959e66c1a26b",
+        "drawCount": 4764
+      }
+    },
+    {
+      "gameId": "golden-002",
+      "seed": 2,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 2",
+      "periods": 4,
+      "homeScore": 116,
+      "awayScore": 106,
+      "stats": {
+        "resultHash": "140f2e22705e6ac576ebd036d5dbb065968a819e19d62d3a196d29ff2ef8836e",
+        "prngTraceHash": "815fb698ef92d0be01838d7c3f4a373607155aaa22776246515493785792cfec",
+        "drawCount": 4872
+      },
+      "full": {
+        "resultHash": "140f2e22705e6ac576ebd036d5dbb065968a819e19d62d3a196d29ff2ef8836e",
+        "prngTraceHash": "815fb698ef92d0be01838d7c3f4a373607155aaa22776246515493785792cfec",
+        "drawCount": 4872
+      }
+    },
+    {
+      "gameId": "golden-003",
+      "seed": 3,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 3",
+      "periods": 4,
+      "homeScore": 113,
+      "awayScore": 106,
+      "stats": {
+        "resultHash": "313d527d02fb4092f0b5b589002ceacaa5c52dd3a62fd6483ca712dc8efe82fb",
+        "prngTraceHash": "790c2ec1f1f831be6ca21270d906c5ccedae8fa8e4dfb261b9c506b0a0a9f60b",
+        "drawCount": 4988
+      },
+      "full": {
+        "resultHash": "313d527d02fb4092f0b5b589002ceacaa5c52dd3a62fd6483ca712dc8efe82fb",
+        "prngTraceHash": "790c2ec1f1f831be6ca21270d906c5ccedae8fa8e4dfb261b9c506b0a0a9f60b",
+        "drawCount": 4988
+      }
+    },
+    {
+      "gameId": "golden-004",
+      "seed": 4,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 4",
+      "periods": 4,
+      "homeScore": 101,
+      "awayScore": 132,
+      "stats": {
+        "resultHash": "eca86ed95ce0d3830b12f85654b2ba6630d6d705ad13dcef5acb6ca1a14f26ef",
+        "prngTraceHash": "ed7284465cf2c08ddd071823e5b77a1f3f9406b91e77d856d410dd0d8d116d79",
+        "drawCount": 4872
+      },
+      "full": {
+        "resultHash": "eca86ed95ce0d3830b12f85654b2ba6630d6d705ad13dcef5acb6ca1a14f26ef",
+        "prngTraceHash": "ed7284465cf2c08ddd071823e5b77a1f3f9406b91e77d856d410dd0d8d116d79",
+        "drawCount": 4872
+      }
+    },
+    {
+      "gameId": "golden-005",
+      "seed": 5,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 5",
+      "periods": 4,
+      "homeScore": 112,
+      "awayScore": 126,
+      "stats": {
+        "resultHash": "106ca54cb85bfe04c6327d7c93dcb351c138f0c3497f669e06384aa64b4359e6",
+        "prngTraceHash": "90aadce7a680c18214f889499bce24c8091477e2d6ca7905e043d3820f60abd8",
+        "drawCount": 4934
+      },
+      "full": {
+        "resultHash": "106ca54cb85bfe04c6327d7c93dcb351c138f0c3497f669e06384aa64b4359e6",
+        "prngTraceHash": "90aadce7a680c18214f889499bce24c8091477e2d6ca7905e043d3820f60abd8",
+        "drawCount": 4934
+      }
+    },
+    {
+      "gameId": "golden-006",
+      "seed": 6,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 6",
+      "periods": 4,
+      "homeScore": 109,
+      "awayScore": 99,
+      "stats": {
+        "resultHash": "8de0af8c53d30da4aecfce2ce3d3c4799c7916e60e83f95b3557ee7932a2e4a8",
+        "prngTraceHash": "607900d9054c61f31ad8d7b6eeb6c4246de54559dd98113933a2186a9fa113d7",
+        "drawCount": 4953
+      },
+      "full": {
+        "resultHash": "8de0af8c53d30da4aecfce2ce3d3c4799c7916e60e83f95b3557ee7932a2e4a8",
+        "prngTraceHash": "607900d9054c61f31ad8d7b6eeb6c4246de54559dd98113933a2186a9fa113d7",
+        "drawCount": 4953
+      }
+    },
+    {
+      "gameId": "golden-007",
+      "seed": 7,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 7",
+      "periods": 4,
+      "homeScore": 123,
+      "awayScore": 113,
+      "stats": {
+        "resultHash": "1316918fa328915acb1b2ab7313fcbf1a0072fa222e762f5ba08095104c509f2",
+        "prngTraceHash": "255d5a38cdb56788788ba62a3c21de749666080eb19762ac6928f3455664b12c",
+        "drawCount": 5045
+      },
+      "full": {
+        "resultHash": "1316918fa328915acb1b2ab7313fcbf1a0072fa222e762f5ba08095104c509f2",
+        "prngTraceHash": "255d5a38cdb56788788ba62a3c21de749666080eb19762ac6928f3455664b12c",
+        "drawCount": 5045
+      }
+    },
+    {
+      "gameId": "golden-008",
+      "seed": 8,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 8",
+      "periods": 4,
+      "homeScore": 111,
+      "awayScore": 116,
+      "stats": {
+        "resultHash": "809cf047dd113988c63ac9af8b685e07f44455da5df73abe734cbd05c8ca6f8f",
+        "prngTraceHash": "927da43e333e2bb41d776ba692700dbba6838a0c5caf0653a2121f9e57a97d78",
+        "drawCount": 5120
+      },
+      "full": {
+        "resultHash": "809cf047dd113988c63ac9af8b685e07f44455da5df73abe734cbd05c8ca6f8f",
+        "prngTraceHash": "927da43e333e2bb41d776ba692700dbba6838a0c5caf0653a2121f9e57a97d78",
+        "drawCount": 5120
+      }
+    },
+    {
+      "gameId": "golden-009",
+      "seed": 9,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 9",
+      "periods": 4,
+      "homeScore": 117,
+      "awayScore": 108,
+      "stats": {
+        "resultHash": "4b60196b9842be98d20ab91c4b4fb6016c291c1da1ec59374e6cd93c0e6c1417",
+        "prngTraceHash": "bb464ff1704bcb43c9350eab6be27ff491488e85744d87b385bed1e47e7940cb",
+        "drawCount": 5026
+      },
+      "full": {
+        "resultHash": "4b60196b9842be98d20ab91c4b4fb6016c291c1da1ec59374e6cd93c0e6c1417",
+        "prngTraceHash": "bb464ff1704bcb43c9350eab6be27ff491488e85744d87b385bed1e47e7940cb",
+        "drawCount": 5026
+      }
+    },
+    {
+      "gameId": "golden-010",
+      "seed": 10,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 10",
+      "periods": 4,
+      "homeScore": 124,
+      "awayScore": 112,
+      "stats": {
+        "resultHash": "d02d70f64d548384ecf8a87baa0aea0ae93a75cd53f064ce6cb82af98a2b4b36",
+        "prngTraceHash": "defe179dca967da89684eb097d322e2a9e506513fbbe7c78569f1667486309ed",
+        "drawCount": 4760
+      },
+      "full": {
+        "resultHash": "d02d70f64d548384ecf8a87baa0aea0ae93a75cd53f064ce6cb82af98a2b4b36",
+        "prngTraceHash": "defe179dca967da89684eb097d322e2a9e506513fbbe7c78569f1667486309ed",
+        "drawCount": 4760
+      }
+    },
+    {
+      "gameId": "golden-011",
+      "seed": 11,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 11",
+      "periods": 4,
+      "homeScore": 105,
+      "awayScore": 106,
+      "stats": {
+        "resultHash": "314703513551898296385acb2c5c2d865bf78ecf1ae857601fd625d653d75862",
+        "prngTraceHash": "882514282999097efbd8efbdd7fc5d694078fc28f6bc70dfa7eb01d70e670b76",
+        "drawCount": 4881
+      },
+      "full": {
+        "resultHash": "314703513551898296385acb2c5c2d865bf78ecf1ae857601fd625d653d75862",
+        "prngTraceHash": "882514282999097efbd8efbdd7fc5d694078fc28f6bc70dfa7eb01d70e670b76",
+        "drawCount": 4881
+      }
+    },
+    {
+      "gameId": "golden-012",
+      "seed": 12,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 12",
+      "periods": 4,
+      "homeScore": 117,
+      "awayScore": 84,
+      "stats": {
+        "resultHash": "f5446a8e4041d497f92bba6101d898def93470480b28ddcf706ac231bbf58b55",
+        "prngTraceHash": "ce4bc69967905c9d36c2bfa0edd7fad7589d9ba3059d85a817d12232625e2f26",
+        "drawCount": 5054
+      },
+      "full": {
+        "resultHash": "f5446a8e4041d497f92bba6101d898def93470480b28ddcf706ac231bbf58b55",
+        "prngTraceHash": "ce4bc69967905c9d36c2bfa0edd7fad7589d9ba3059d85a817d12232625e2f26",
+        "drawCount": 5054
+      }
+    },
+    {
+      "gameId": "golden-013",
+      "seed": 13,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 13",
+      "periods": 4,
+      "homeScore": 111,
+      "awayScore": 124,
+      "stats": {
+        "resultHash": "dde89199b19a24491eae2bf0d84ffb359a551e4603c350221119916a786a857e",
+        "prngTraceHash": "4f32de54bf5c898769b7b2ce73f5873d3602ccfd63b49dc0ee39b2462a29cd8d",
+        "drawCount": 4951
+      },
+      "full": {
+        "resultHash": "dde89199b19a24491eae2bf0d84ffb359a551e4603c350221119916a786a857e",
+        "prngTraceHash": "4f32de54bf5c898769b7b2ce73f5873d3602ccfd63b49dc0ee39b2462a29cd8d",
+        "drawCount": 4951
+      }
+    },
+    {
+      "gameId": "golden-014",
+      "seed": 14,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 14",
+      "periods": 4,
+      "homeScore": 123,
+      "awayScore": 115,
+      "stats": {
+        "resultHash": "06195f9b5f39e994d97e0bf2728e29b7b903a35d4e0178d9e93b5202194db011",
+        "prngTraceHash": "5cac68f142481a03aec940f282dbb0aea22d86ab3a1118076d075a9146e988ed",
+        "drawCount": 5234
+      },
+      "full": {
+        "resultHash": "06195f9b5f39e994d97e0bf2728e29b7b903a35d4e0178d9e93b5202194db011",
+        "prngTraceHash": "5cac68f142481a03aec940f282dbb0aea22d86ab3a1118076d075a9146e988ed",
+        "drawCount": 5234
+      }
+    },
+    {
+      "gameId": "golden-015",
+      "seed": 15,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 15",
+      "periods": 4,
+      "homeScore": 97,
+      "awayScore": 123,
+      "stats": {
+        "resultHash": "c5bb4de3a1189788506b9e0fce8d02fef49cfd63277e550632388c4a7f5c008f",
+        "prngTraceHash": "bcca5c47b82fa88920658362ecf5a8ce7f518478c681b0a353478babc61f898e",
+        "drawCount": 5079
+      },
+      "full": {
+        "resultHash": "c5bb4de3a1189788506b9e0fce8d02fef49cfd63277e550632388c4a7f5c008f",
+        "prngTraceHash": "bcca5c47b82fa88920658362ecf5a8ce7f518478c681b0a353478babc61f898e",
+        "drawCount": 5079
+      }
+    },
+    {
+      "gameId": "golden-016",
+      "seed": 16,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 16",
+      "periods": 4,
+      "homeScore": 120,
+      "awayScore": 128,
+      "stats": {
+        "resultHash": "fb4f7b7074c5ab1407d5f60b370645cb0338150bab6ff85c534ced7f407da051",
+        "prngTraceHash": "a5b4f177683c212ab2ad1c3f3645d9616e31845d0cbb302cb07e55910c3fd22c",
+        "drawCount": 4859
+      },
+      "full": {
+        "resultHash": "fb4f7b7074c5ab1407d5f60b370645cb0338150bab6ff85c534ced7f407da051",
+        "prngTraceHash": "a5b4f177683c212ab2ad1c3f3645d9616e31845d0cbb302cb07e55910c3fd22c",
+        "drawCount": 4859
+      }
+    },
+    {
+      "gameId": "golden-017",
+      "seed": 17,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 17",
+      "periods": 4,
+      "homeScore": 115,
+      "awayScore": 108,
+      "stats": {
+        "resultHash": "c6e42e99353b56e055370b435650b769eaa93e6f27a8bc328250e42c4e846e75",
+        "prngTraceHash": "6f8ea2cddfd2e0508de839db408bd75f997acafcab78945d597189a434f9944e",
+        "drawCount": 5120
+      },
+      "full": {
+        "resultHash": "c6e42e99353b56e055370b435650b769eaa93e6f27a8bc328250e42c4e846e75",
+        "prngTraceHash": "6f8ea2cddfd2e0508de839db408bd75f997acafcab78945d597189a434f9944e",
+        "drawCount": 5120
+      }
+    },
+    {
+      "gameId": "golden-018",
+      "seed": 18,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 18",
+      "periods": 4,
+      "homeScore": 108,
+      "awayScore": 115,
+      "stats": {
+        "resultHash": "7ba3c12a6f3cf0ca2e85620e34b50244f1f04b52f7dd47cbe76021530b2bd63f",
+        "prngTraceHash": "1f2d5ae65626bed7ddfc07b01fb32962b2c56671ce99ea8e01b6524685456eee",
+        "drawCount": 4916
+      },
+      "full": {
+        "resultHash": "7ba3c12a6f3cf0ca2e85620e34b50244f1f04b52f7dd47cbe76021530b2bd63f",
+        "prngTraceHash": "1f2d5ae65626bed7ddfc07b01fb32962b2c56671ce99ea8e01b6524685456eee",
+        "drawCount": 4916
+      }
+    },
+    {
+      "gameId": "golden-019",
+      "seed": 19,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 19",
+      "periods": 4,
+      "homeScore": 119,
+      "awayScore": 126,
+      "stats": {
+        "resultHash": "4c6f7fa2d5865041ea8e86d496b3ad13bec85375239064db949c7b9929bac39d",
+        "prngTraceHash": "146c70a4fddb8acd59f26686b69211522d213d7e29421331a75481ca316e7780",
+        "drawCount": 5113
+      },
+      "full": {
+        "resultHash": "4c6f7fa2d5865041ea8e86d496b3ad13bec85375239064db949c7b9929bac39d",
+        "prngTraceHash": "146c70a4fddb8acd59f26686b69211522d213d7e29421331a75481ca316e7780",
+        "drawCount": 5113
+      }
+    },
+    {
+      "gameId": "golden-020",
+      "seed": 20,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 20",
+      "periods": 4,
+      "homeScore": 115,
+      "awayScore": 90,
+      "stats": {
+        "resultHash": "f5518ce4003e2e57d09559f4e45aac77d2f397cdee712d28a00487ed1972f4cd",
+        "prngTraceHash": "3331e46c711531e028e103307f39bcd4907be6910fed9f037ad207a4073ac14c",
+        "drawCount": 4930
+      },
+      "full": {
+        "resultHash": "f5518ce4003e2e57d09559f4e45aac77d2f397cdee712d28a00487ed1972f4cd",
+        "prngTraceHash": "3331e46c711531e028e103307f39bcd4907be6910fed9f037ad207a4073ac14c",
+        "drawCount": 4930
+      }
+    },
+    {
+      "gameId": "golden-021",
+      "seed": 21,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 21",
+      "periods": 4,
+      "homeScore": 98,
+      "awayScore": 123,
+      "stats": {
+        "resultHash": "cc9d278f7636cb64fdb8ced646f6fa08dceb2aab92b9d38eb812d68cd2146b75",
+        "prngTraceHash": "13d3f15e3383f586e711c178473433bc5eb181cd2e8d420995a5246ae8cc060b",
+        "drawCount": 5001
+      },
+      "full": {
+        "resultHash": "cc9d278f7636cb64fdb8ced646f6fa08dceb2aab92b9d38eb812d68cd2146b75",
+        "prngTraceHash": "13d3f15e3383f586e711c178473433bc5eb181cd2e8d420995a5246ae8cc060b",
+        "drawCount": 5001
+      }
+    },
+    {
+      "gameId": "golden-022",
+      "seed": 22,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 22",
+      "periods": 4,
+      "homeScore": 114,
+      "awayScore": 106,
+      "stats": {
+        "resultHash": "4aa40dd1781ed08721398b4c2e0ddd26e9fd08b536ad362240d204b302f05925",
+        "prngTraceHash": "acace89284d26df1eab028247b81bd292a456c309b3add26a711d323fa294c95",
+        "drawCount": 5140
+      },
+      "full": {
+        "resultHash": "4aa40dd1781ed08721398b4c2e0ddd26e9fd08b536ad362240d204b302f05925",
+        "prngTraceHash": "acace89284d26df1eab028247b81bd292a456c309b3add26a711d323fa294c95",
+        "drawCount": 5140
+      }
+    },
+    {
+      "gameId": "golden-023",
+      "seed": 23,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 23",
+      "periods": 4,
+      "homeScore": 109,
+      "awayScore": 111,
+      "stats": {
+        "resultHash": "ab5c5759837ff165ee2661b64b5bc96b1b44b2e3c1ef133e08b64e4668c1e362",
+        "prngTraceHash": "33203f0bf227042ab0f763cc0946586701313bbddfd51447d3fd39f3eed8a80f",
+        "drawCount": 5147
+      },
+      "full": {
+        "resultHash": "ab5c5759837ff165ee2661b64b5bc96b1b44b2e3c1ef133e08b64e4668c1e362",
+        "prngTraceHash": "33203f0bf227042ab0f763cc0946586701313bbddfd51447d3fd39f3eed8a80f",
+        "drawCount": 5147
+      }
+    },
+    {
+      "gameId": "golden-024",
+      "seed": 24,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 24",
+      "periods": 4,
+      "homeScore": 117,
+      "awayScore": 126,
+      "stats": {
+        "resultHash": "26a43d471770af7bf3eba0f7868a3b42947f6aa627d5fa07f88f2f5ca58fddc0",
+        "prngTraceHash": "fca1c7c0de37c4a8d34b151076f507200dbd2a58a2ca0cf55ab2c36a12118d36",
+        "drawCount": 4959
+      },
+      "full": {
+        "resultHash": "26a43d471770af7bf3eba0f7868a3b42947f6aa627d5fa07f88f2f5ca58fddc0",
+        "prngTraceHash": "fca1c7c0de37c4a8d34b151076f507200dbd2a58a2ca0cf55ab2c36a12118d36",
+        "drawCount": 4959
+      }
+    },
+    {
+      "gameId": "golden-025",
+      "seed": 25,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 25",
+      "periods": 4,
+      "homeScore": 99,
+      "awayScore": 128,
+      "stats": {
+        "resultHash": "5b026846e6cb7aef2722477e81fcd6ae4589e482ffa45dc9c922bb691f5453ef",
+        "prngTraceHash": "aa744dc477488d3ab54893ee2ab65dfee22647e6e9e8a7d7a882f07105945b7b",
+        "drawCount": 4879
+      },
+      "full": {
+        "resultHash": "5b026846e6cb7aef2722477e81fcd6ae4589e482ffa45dc9c922bb691f5453ef",
+        "prngTraceHash": "aa744dc477488d3ab54893ee2ab65dfee22647e6e9e8a7d7a882f07105945b7b",
+        "drawCount": 4879
+      }
+    },
+    {
+      "gameId": "golden-026",
+      "seed": 26,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 26",
+      "periods": 4,
+      "homeScore": 106,
+      "awayScore": 118,
+      "stats": {
+        "resultHash": "a7ab8b21a68349c39d899eed7a8121c3a9628224ff558a837d11c2df913d588b",
+        "prngTraceHash": "025e90f8ff98f9572d350d38c009c2ade80acfc1197fbf6d456de437fd6b6528",
+        "drawCount": 5035
+      },
+      "full": {
+        "resultHash": "a7ab8b21a68349c39d899eed7a8121c3a9628224ff558a837d11c2df913d588b",
+        "prngTraceHash": "025e90f8ff98f9572d350d38c009c2ade80acfc1197fbf6d456de437fd6b6528",
+        "drawCount": 5035
+      }
+    },
+    {
+      "gameId": "golden-027",
+      "seed": 27,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 27",
+      "periods": 4,
+      "homeScore": 115,
+      "awayScore": 110,
+      "stats": {
+        "resultHash": "d3621c87af823fcf817e18574c8d4e270435b9a546379c2e9e4940f941a80de7",
+        "prngTraceHash": "e84507c0e7db55aa11f35c79a9f07f6c2d6b28d5d1ffb9ccd8edad306347beb0",
+        "drawCount": 4890
+      },
+      "full": {
+        "resultHash": "d3621c87af823fcf817e18574c8d4e270435b9a546379c2e9e4940f941a80de7",
+        "prngTraceHash": "e84507c0e7db55aa11f35c79a9f07f6c2d6b28d5d1ffb9ccd8edad306347beb0",
+        "drawCount": 4890
+      }
+    },
+    {
+      "gameId": "golden-028",
+      "seed": 28,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 28",
+      "periods": 4,
+      "homeScore": 119,
+      "awayScore": 109,
+      "stats": {
+        "resultHash": "3ef85e8bc1d33b05d9cf286ea0cbd568bcfb2207812f2127166e65533e09ec6d",
+        "prngTraceHash": "6490b7f43434845c7e27c3e22b615e3f489585f31700e6282bed44b9eb378370",
+        "drawCount": 4927
+      },
+      "full": {
+        "resultHash": "3ef85e8bc1d33b05d9cf286ea0cbd568bcfb2207812f2127166e65533e09ec6d",
+        "prngTraceHash": "6490b7f43434845c7e27c3e22b615e3f489585f31700e6282bed44b9eb378370",
+        "drawCount": 4927
+      }
+    },
+    {
+      "gameId": "golden-029",
+      "seed": 29,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 29",
+      "periods": 4,
+      "homeScore": 120,
+      "awayScore": 115,
+      "stats": {
+        "resultHash": "708a4dcb878c710acd34bdb6a55b99251d0fcc7bf30d467049c2a44cddcbe535",
+        "prngTraceHash": "ea3dabdb9cec24b4beff2c6e00b4e0bd0b0e3b186aedf0c94704bc8296e8ce81",
+        "drawCount": 5143
+      },
+      "full": {
+        "resultHash": "708a4dcb878c710acd34bdb6a55b99251d0fcc7bf30d467049c2a44cddcbe535",
+        "prngTraceHash": "ea3dabdb9cec24b4beff2c6e00b4e0bd0b0e3b186aedf0c94704bc8296e8ce81",
+        "drawCount": 5143
+      }
+    },
+    {
+      "gameId": "golden-030",
+      "seed": 30,
+      "category": "REGULATION",
+      "description": "Default profile, regulation seed 30",
+      "periods": 4,
+      "homeScore": 111,
+      "awayScore": 126,
+      "stats": {
+        "resultHash": "1e4e9b377a01c1e358d1cadfd31b3c9d55a54ebf3c13056896622921989a519a",
+        "prngTraceHash": "d74e18398ab583a19b87f49ef772c7a804bec0259a40a60876a414b0c7a5cf30",
+        "drawCount": 4832
+      },
+      "full": {
+        "resultHash": "1e4e9b377a01c1e358d1cadfd31b3c9d55a54ebf3c13056896622921989a519a",
+        "prngTraceHash": "d74e18398ab583a19b87f49ef772c7a804bec0259a40a60876a414b0c7a5cf30",
+        "drawCount": 4832
+      }
+    },
+    {
+      "gameId": "golden-031",
+      "seed": 72,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 72)",
+      "periods": 5,
+      "homeScore": 118,
+      "awayScore": 120,
+      "stats": {
+        "resultHash": "132ff0cf0cbc5a79c3cc443e2f1079de940ab742271f9e43a15c96f623a072bb",
+        "prngTraceHash": "b8bc44dde2d81bbf8880faa5463c6aa2a49c1b03b687c1101fb2a5c44875acb4",
+        "drawCount": 5394
+      },
+      "full": {
+        "resultHash": "132ff0cf0cbc5a79c3cc443e2f1079de940ab742271f9e43a15c96f623a072bb",
+        "prngTraceHash": "b8bc44dde2d81bbf8880faa5463c6aa2a49c1b03b687c1101fb2a5c44875acb4",
+        "drawCount": 5394
+      }
+    },
+    {
+      "gameId": "golden-032",
+      "seed": 96,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 96)",
+      "periods": 5,
+      "homeScore": 107,
+      "awayScore": 104,
+      "stats": {
+        "resultHash": "5fb89f70c916dde340e48923989573ab2b5c87810159d9d8e2185b85b08770ba",
+        "prngTraceHash": "cae78a4daefaa4af68bf29b3355ca44e45277b9219f9bc83ea0474ef55909a9f",
+        "drawCount": 5735
+      },
+      "full": {
+        "resultHash": "5fb89f70c916dde340e48923989573ab2b5c87810159d9d8e2185b85b08770ba",
+        "prngTraceHash": "cae78a4daefaa4af68bf29b3355ca44e45277b9219f9bc83ea0474ef55909a9f",
+        "drawCount": 5735
+      }
+    },
+    {
+      "gameId": "golden-033",
+      "seed": 180,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 180)",
+      "periods": 5,
+      "homeScore": 120,
+      "awayScore": 124,
+      "stats": {
+        "resultHash": "efac9c2aaf1a576eb05c13e039c9315669db48aeda139d810af96b0934817049",
+        "prngTraceHash": "dd295e6c70c94cf07b615b3e3a573573e0d3d5962782b750f298964fcc1edcde",
+        "drawCount": 5608
+      },
+      "full": {
+        "resultHash": "efac9c2aaf1a576eb05c13e039c9315669db48aeda139d810af96b0934817049",
+        "prngTraceHash": "dd295e6c70c94cf07b615b3e3a573573e0d3d5962782b750f298964fcc1edcde",
+        "drawCount": 5608
+      }
+    },
+    {
+      "gameId": "golden-034",
+      "seed": 193,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 193)",
+      "periods": 5,
+      "homeScore": 121,
+      "awayScore": 123,
+      "stats": {
+        "resultHash": "45a4c8ff1b97f44503639b4ecdd85289677af584a8265afa442c439e4b2cb302",
+        "prngTraceHash": "5dd00d872738d510cf088796c27b873b1ec87e1100f8ae4aeaee1ead3bfe3f83",
+        "drawCount": 5443
+      },
+      "full": {
+        "resultHash": "45a4c8ff1b97f44503639b4ecdd85289677af584a8265afa442c439e4b2cb302",
+        "prngTraceHash": "5dd00d872738d510cf088796c27b873b1ec87e1100f8ae4aeaee1ead3bfe3f83",
+        "drawCount": 5443
+      }
+    },
+    {
+      "gameId": "golden-035",
+      "seed": 217,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 217)",
+      "periods": 5,
+      "homeScore": 118,
+      "awayScore": 127,
+      "stats": {
+        "resultHash": "42f550a6b76b634653f97d8f1adc2be202814d96a7a20aa210f6e02461d306f8",
+        "prngTraceHash": "6ae5eeb08a2073c54d50f9ed654ab809012e45835982803059dbaecb5f9d37e9",
+        "drawCount": 5427
+      },
+      "full": {
+        "resultHash": "42f550a6b76b634653f97d8f1adc2be202814d96a7a20aa210f6e02461d306f8",
+        "prngTraceHash": "6ae5eeb08a2073c54d50f9ed654ab809012e45835982803059dbaecb5f9d37e9",
+        "drawCount": 5427
+      }
+    },
+    {
+      "gameId": "golden-036",
+      "seed": 259,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 259)",
+      "periods": 5,
+      "homeScore": 120,
+      "awayScore": 124,
+      "stats": {
+        "resultHash": "3452079f14f67a74c51870825ca20bd3a80f43ef933122644c47e65c3086f1eb",
+        "prngTraceHash": "754f2898fbb79d885219e5397975d27a73e1e74db81a2192a1ba862b486c8c09",
+        "drawCount": 5659
+      },
+      "full": {
+        "resultHash": "3452079f14f67a74c51870825ca20bd3a80f43ef933122644c47e65c3086f1eb",
+        "prngTraceHash": "754f2898fbb79d885219e5397975d27a73e1e74db81a2192a1ba862b486c8c09",
+        "drawCount": 5659
+      }
+    },
+    {
+      "gameId": "golden-037",
+      "seed": 274,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 274)",
+      "periods": 5,
+      "homeScore": 111,
+      "awayScore": 125,
+      "stats": {
+        "resultHash": "735a3be70762e4c82f17fd8d7aa176037a50dd4af82b489fe21462ad7597629f",
+        "prngTraceHash": "f82e112b20575bb766b8619d4c41556af783f8d4a976f758bf7eb6a57201f29f",
+        "drawCount": 5471
+      },
+      "full": {
+        "resultHash": "735a3be70762e4c82f17fd8d7aa176037a50dd4af82b489fe21462ad7597629f",
+        "prngTraceHash": "f82e112b20575bb766b8619d4c41556af783f8d4a976f758bf7eb6a57201f29f",
+        "drawCount": 5471
+      }
+    },
+    {
+      "gameId": "golden-038",
+      "seed": 276,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 276)",
+      "periods": 5,
+      "homeScore": 109,
+      "awayScore": 113,
+      "stats": {
+        "resultHash": "38878e114771c442af82d0da1d21dfcfc3dc42f572ea5a53b9cf1548cc2d02cc",
+        "prngTraceHash": "f6cc0fc8b3911922ecfc8e5fa1f26c76f50d16ee5861ba4f4924a79215300fd1",
+        "drawCount": 5575
+      },
+      "full": {
+        "resultHash": "38878e114771c442af82d0da1d21dfcfc3dc42f572ea5a53b9cf1548cc2d02cc",
+        "prngTraceHash": "f6cc0fc8b3911922ecfc8e5fa1f26c76f50d16ee5861ba4f4924a79215300fd1",
+        "drawCount": 5575
+      }
+    },
+    {
+      "gameId": "golden-039",
+      "seed": 90,
+      "category": "DOUBLE_OVERTIME",
+      "description": "Default profile, 2 OT double-overtime (seed 90)",
+      "periods": 6,
+      "homeScore": 145,
+      "awayScore": 137,
+      "stats": {
+        "resultHash": "69047caa1c8f35fb7e4631a3425ad2490e041d15d460e9a103603fa80da2a9c3",
+        "prngTraceHash": "e9bdf75063575a6cb173d78a86896d8466911a375d1050ff64219e492534239a",
+        "drawCount": 6287
+      },
+      "full": {
+        "resultHash": "69047caa1c8f35fb7e4631a3425ad2490e041d15d460e9a103603fa80da2a9c3",
+        "prngTraceHash": "e9bdf75063575a6cb173d78a86896d8466911a375d1050ff64219e492534239a",
+        "drawCount": 6287
+      }
+    },
+    {
+      "gameId": "golden-040",
+      "seed": 368,
+      "category": "OVERTIME",
+      "description": "Default profile, 1 OT (seed 368)",
+      "periods": 5,
+      "homeScore": 130,
+      "awayScore": 127,
+      "stats": {
+        "resultHash": "86e7692ebbbb1290d54a70dc15b8af0536f21fca39e581456522769aa0143b21",
+        "prngTraceHash": "fa545ed4d93cb19be0ecbc152c4cb4489653d257008054b0a1f238e7d6d00596",
+        "drawCount": 5390
+      },
+      "full": {
+        "resultHash": "86e7692ebbbb1290d54a70dc15b8af0536f21fca39e581456522769aa0143b21",
+        "prngTraceHash": "fa545ed4d93cb19be0ecbc152c4cb4489653d257008054b0a1f238e7d6d00596",
+        "drawCount": 5390
+      }
+    },
+    {
+      "gameId": "golden-041",
+      "seed": 1,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 70 vs away 40, seed 1)",
+      "periods": 4,
+      "homeScore": 135,
+      "awayScore": 69,
+      "stats": {
+        "resultHash": "257f4ad017b502b1e83d9d3d59b9c223f9d65da4b08a68e57aa0f3bd1e964cdb",
+        "prngTraceHash": "a644c02d120999c440b54f8591f2102e12801bb081ec9ef0caebd6fceedc2a32",
+        "drawCount": 4918
+      },
+      "full": {
+        "resultHash": "257f4ad017b502b1e83d9d3d59b9c223f9d65da4b08a68e57aa0f3bd1e964cdb",
+        "prngTraceHash": "a644c02d120999c440b54f8591f2102e12801bb081ec9ef0caebd6fceedc2a32",
+        "drawCount": 4918
+      }
+    },
+    {
+      "gameId": "golden-042",
+      "seed": 2,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 40 vs away 70, seed 2)",
+      "periods": 4,
+      "homeScore": 68,
+      "awayScore": 144,
+      "stats": {
+        "resultHash": "fe4418c6faa2166490a3a69f997e10777ec4cacd9ba731372b374b2babc00a33",
+        "prngTraceHash": "5a9bbbc8e865c69a6b8cdc188a25f97b13c2c6dbced7490ca68586bb430917e7",
+        "drawCount": 4799
+      },
+      "full": {
+        "resultHash": "fe4418c6faa2166490a3a69f997e10777ec4cacd9ba731372b374b2babc00a33",
+        "prngTraceHash": "5a9bbbc8e865c69a6b8cdc188a25f97b13c2c6dbced7490ca68586bb430917e7",
+        "drawCount": 4799
+      }
+    },
+    {
+      "gameId": "golden-043",
+      "seed": 3,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 75 vs away 35, seed 3)",
+      "periods": 4,
+      "homeScore": 180,
+      "awayScore": 75,
+      "stats": {
+        "resultHash": "8d341fec67ef90c2b72ce0a9cd2f27eef571b8f22dcaf6d145405d19da28d0f2",
+        "prngTraceHash": "b852409036ee48e89ed67460014de628bad94099ad55cf6250b5d56fc75590cd",
+        "drawCount": 5135
+      },
+      "full": {
+        "resultHash": "8d341fec67ef90c2b72ce0a9cd2f27eef571b8f22dcaf6d145405d19da28d0f2",
+        "prngTraceHash": "b852409036ee48e89ed67460014de628bad94099ad55cf6250b5d56fc75590cd",
+        "drawCount": 5135
+      }
+    },
+    {
+      "gameId": "golden-044",
+      "seed": 4,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 35 vs away 75, seed 4)",
+      "periods": 4,
+      "homeScore": 80,
+      "awayScore": 171,
+      "stats": {
+        "resultHash": "21decb6237cabb3a344d1e4066cb82abd07e70831296d554d29739a54ffb598b",
+        "prngTraceHash": "f46ffabb8895ee47b5cc2fddcde1cb7d00f5daa1d3c1b87d321797f4efe96d13",
+        "drawCount": 5098
+      },
+      "full": {
+        "resultHash": "21decb6237cabb3a344d1e4066cb82abd07e70831296d554d29739a54ffb598b",
+        "prngTraceHash": "f46ffabb8895ee47b5cc2fddcde1cb7d00f5daa1d3c1b87d321797f4efe96d13",
+        "drawCount": 5098
+      }
+    },
+    {
+      "gameId": "golden-045",
+      "seed": 5,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 80 vs away 30, seed 5)",
+      "periods": 4,
+      "homeScore": 181,
+      "awayScore": 72,
+      "stats": {
+        "resultHash": "7546b7cf79ce8541d5d8dc79b0fecf3106a11837233434028af0b5bbb493e3d3",
+        "prngTraceHash": "8686e30c56cdd6f383c0939234be4c3996524dc2e721bcfc527a6711ee535c0e",
+        "drawCount": 5128
+      },
+      "full": {
+        "resultHash": "7546b7cf79ce8541d5d8dc79b0fecf3106a11837233434028af0b5bbb493e3d3",
+        "prngTraceHash": "8686e30c56cdd6f383c0939234be4c3996524dc2e721bcfc527a6711ee535c0e",
+        "drawCount": 5128
+      }
+    },
+    {
+      "gameId": "golden-046",
+      "seed": 6,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 30 vs away 80, seed 6)",
+      "periods": 4,
+      "homeScore": 64,
+      "awayScore": 167,
+      "stats": {
+        "resultHash": "068a46a09dbdab70628d5c9258cf1545f2f9cf284d1d196dcca756067dab05c7",
+        "prngTraceHash": "61de27305eaaa7a32be9ca0b8ff936321f08598e33c31b8245c204e85e9bc51e",
+        "drawCount": 4879
+      },
+      "full": {
+        "resultHash": "068a46a09dbdab70628d5c9258cf1545f2f9cf284d1d196dcca756067dab05c7",
+        "prngTraceHash": "61de27305eaaa7a32be9ca0b8ff936321f08598e33c31b8245c204e85e9bc51e",
+        "drawCount": 4879
+      }
+    },
+    {
+      "gameId": "golden-047",
+      "seed": 7,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 85 vs away 25, seed 7)",
+      "periods": 4,
+      "homeScore": 176,
+      "awayScore": 52,
+      "stats": {
+        "resultHash": "0e40165b05b876468623fe022971b3fcae32f73c2084b8ab06c6344a61f5e69c",
+        "prngTraceHash": "d0bb844afe8ccf8c60b93efb9db55457087937c28a5fff0a1c1c4f9a2b2a6d24",
+        "drawCount": 4798
+      },
+      "full": {
+        "resultHash": "0e40165b05b876468623fe022971b3fcae32f73c2084b8ab06c6344a61f5e69c",
+        "prngTraceHash": "d0bb844afe8ccf8c60b93efb9db55457087937c28a5fff0a1c1c4f9a2b2a6d24",
+        "drawCount": 4798
+      }
+    },
+    {
+      "gameId": "golden-048",
+      "seed": 8,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 25 vs away 85, seed 8)",
+      "periods": 4,
+      "homeScore": 48,
+      "awayScore": 208,
+      "stats": {
+        "resultHash": "e0ae0371af14abb3717aa851f8a590bb68d0a1ef01c3bb36fd6416595991b753",
+        "prngTraceHash": "a4adb81360cac374917ec845ae53b951b30250be716e724afcb0e4048f281eca",
+        "drawCount": 4982
+      },
+      "full": {
+        "resultHash": "e0ae0371af14abb3717aa851f8a590bb68d0a1ef01c3bb36fd6416595991b753",
+        "prngTraceHash": "a4adb81360cac374917ec845ae53b951b30250be716e724afcb0e4048f281eca",
+        "drawCount": 4982
+      }
+    },
+    {
+      "gameId": "golden-049",
+      "seed": 9,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 68 vs away 42, seed 9)",
+      "periods": 4,
+      "homeScore": 137,
+      "awayScore": 84,
+      "stats": {
+        "resultHash": "4b15b013b218a7acb51cb94d62993100fd6d00f296eed4b5f447a4397b5dce0e",
+        "prngTraceHash": "eadbaa0516f754ef57293943d72a80dd36b26891ac25fb177d5b1f8975793052",
+        "drawCount": 4975
+      },
+      "full": {
+        "resultHash": "4b15b013b218a7acb51cb94d62993100fd6d00f296eed4b5f447a4397b5dce0e",
+        "prngTraceHash": "eadbaa0516f754ef57293943d72a80dd36b26891ac25fb177d5b1f8975793052",
+        "drawCount": 4975
+      }
+    },
+    {
+      "gameId": "golden-050",
+      "seed": 10,
+      "category": "BLOWOUT",
+      "description": "Blowout matchup (home 42 vs away 68, seed 10)",
+      "periods": 4,
+      "homeScore": 100,
+      "awayScore": 136,
+      "stats": {
+        "resultHash": "f421ff9b6b1e3b1ec2b74845ca4ef1692d5aba19c6b7c2a90dab3d95dba311c6",
+        "prngTraceHash": "e351c2360f172f5e628091a1dab9b1835cd057f1a496d96403b20df45dcb3f21",
+        "drawCount": 4971
+      },
+      "full": {
+        "resultHash": "f421ff9b6b1e3b1ec2b74845ca4ef1692d5aba19c6b7c2a90dab3d95dba311c6",
+        "prngTraceHash": "e351c2360f172f5e628091a1dab9b1835cd057f1a496d96403b20df45dcb3f21",
+        "drawCount": 4971
+      }
+    },
+    {
+      "gameId": "golden-051",
+      "seed": 101,
+      "category": "PROFILE_2K27",
+      "description": "NBA 2K27 profile (nba2k27-v1, seed 101)",
+      "periods": 4,
+      "homeScore": 106,
+      "awayScore": 87,
+      "stats": {
+        "resultHash": "b6cd2e85532fb96be3687bc3f05eeb4fd21d477270003c8bf8340fbb3cf261cb",
+        "prngTraceHash": "f3ab734054f4ef5a97b170d7fb4946fa2d6110d34e11849e0f3fcc31dbaeda17",
+        "drawCount": 5051
+      },
+      "full": {
+        "resultHash": "b6cd2e85532fb96be3687bc3f05eeb4fd21d477270003c8bf8340fbb3cf261cb",
+        "prngTraceHash": "f3ab734054f4ef5a97b170d7fb4946fa2d6110d34e11849e0f3fcc31dbaeda17",
+        "drawCount": 5051
+      }
+    },
+    {
+      "gameId": "golden-052",
+      "seed": 102,
+      "category": "PROFILE_2K27",
+      "description": "NBA 2K27 profile (nba2k27-v1, seed 102)",
+      "periods": 4,
+      "homeScore": 107,
+      "awayScore": 104,
+      "stats": {
+        "resultHash": "7a27a0aff5974e709f89d30354c7f64deba58eec0050d649e9f3d77708e6f196",
+        "prngTraceHash": "e1f19d4fedb171afb94d075803f94379716347be285a73a016bc198b6ce9f5bb",
+        "drawCount": 5162
+      },
+      "full": {
+        "resultHash": "7a27a0aff5974e709f89d30354c7f64deba58eec0050d649e9f3d77708e6f196",
+        "prngTraceHash": "e1f19d4fedb171afb94d075803f94379716347be285a73a016bc198b6ce9f5bb",
+        "drawCount": 5162
+      }
+    },
+    {
+      "gameId": "golden-053",
+      "seed": 103,
+      "category": "PROFILE_2K27",
+      "description": "NBA 2K27 profile (nba2k27-v1, seed 103)",
+      "periods": 4,
+      "homeScore": 128,
+      "awayScore": 98,
+      "stats": {
+        "resultHash": "2de85069ab884195edb5c07e1ca9df1cc9dbbf40e543e61945c1b6abd8b3edb1",
+        "prngTraceHash": "ada29243eae96d8a1210a797a4ea984a2e6897dacec77ef47c83f783deb8e8d0",
+        "drawCount": 4853
+      },
+      "full": {
+        "resultHash": "2de85069ab884195edb5c07e1ca9df1cc9dbbf40e543e61945c1b6abd8b3edb1",
+        "prngTraceHash": "ada29243eae96d8a1210a797a4ea984a2e6897dacec77ef47c83f783deb8e8d0",
+        "drawCount": 4853
+      }
+    },
+    {
+      "gameId": "golden-054",
+      "seed": 104,
+      "category": "PROFILE_2K27",
+      "description": "NBA 2K27 profile (nba2k27-v1, seed 104)",
+      "periods": 4,
+      "homeScore": 87,
+      "awayScore": 109,
+      "stats": {
+        "resultHash": "1a1195970c43a29bb10d103bbb8b6304e602af6fa14e40660d0514ae397e3ca4",
+        "prngTraceHash": "316bea6471454c02abf1fe743be90362339101c620df416c85bb3b7754b341d4",
+        "drawCount": 4951
+      },
+      "full": {
+        "resultHash": "1a1195970c43a29bb10d103bbb8b6304e602af6fa14e40660d0514ae397e3ca4",
+        "prngTraceHash": "316bea6471454c02abf1fe743be90362339101c620df416c85bb3b7754b341d4",
+        "drawCount": 4951
+      }
+    },
+    {
+      "gameId": "golden-055",
+      "seed": 105,
+      "category": "PROFILE_2K27",
+      "description": "NBA 2K27 profile (nba2k27-v1, seed 105)",
+      "periods": 4,
+      "homeScore": 120,
+      "awayScore": 109,
+      "stats": {
+        "resultHash": "2152513a45be4da4bae2ba38d0e74f96d23132a128d721c3e88c31f7b47121a2",
+        "prngTraceHash": "5d7871c5cd4ce6ff2395978952fea7f125fe2a4c1251e915aeed24ad4ae4b65e",
+        "drawCount": 5020
+      },
+      "full": {
+        "resultHash": "2152513a45be4da4bae2ba38d0e74f96d23132a128d721c3e88c31f7b47121a2",
+        "prngTraceHash": "5d7871c5cd4ce6ff2395978952fea7f125fe2a4c1251e915aeed24ad4ae4b65e",
+        "drawCount": 5020
+      }
+    },
+    {
+      "gameId": "golden-056",
+      "seed": 201,
+      "category": "TACTICS",
+      "description": "Tactics: High tempo (1.15) and positive 3pt bias (0.15)",
+      "periods": 4,
+      "homeScore": 117,
+      "awayScore": 123,
+      "stats": {
+        "resultHash": "03902d9933d348256c643be0684a2ec0d392922d75b3b01899b0936888a2cf43",
+        "prngTraceHash": "bdcfb6a6a5dbfb17762cdcb891c062385637cc3436ea9dd53c54e927d2c71184",
+        "drawCount": 5418
+      },
+      "full": {
+        "resultHash": "03902d9933d348256c643be0684a2ec0d392922d75b3b01899b0936888a2cf43",
+        "prngTraceHash": "bdcfb6a6a5dbfb17762cdcb891c062385637cc3436ea9dd53c54e927d2c71184",
+        "drawCount": 5418
+      }
+    },
+    {
+      "gameId": "golden-057",
+      "seed": 202,
+      "category": "TACTICS",
+      "description": "Tactics: Low tempo (0.85) and negative 3pt bias (-0.15)",
+      "periods": 4,
+      "homeScore": 102,
+      "awayScore": 104,
+      "stats": {
+        "resultHash": "f934eed074ee15905b0a3e22948026598914d07098628a21be5d7ea90c595ead",
+        "prngTraceHash": "7b506bad77b2ebeef7b49aac67a34553028928ba2fee9e7bd9e1aeff929238fd",
+        "drawCount": 4259
+      },
+      "full": {
+        "resultHash": "f934eed074ee15905b0a3e22948026598914d07098628a21be5d7ea90c595ead",
+        "prngTraceHash": "7b506bad77b2ebeef7b49aac67a34553028928ba2fee9e7bd9e1aeff929238fd",
+        "drawCount": 4259
+      }
+    },
+    {
+      "gameId": "golden-058",
+      "seed": 203,
+      "category": "TACTICS",
+      "description": "Tactics: High tempo overtime game (seed 203)",
+      "periods": 4,
+      "homeScore": 134,
+      "awayScore": 139,
+      "stats": {
+        "resultHash": "b53ba4726a66610c17abbc9ddb31ee2bdc1178be0dddb9c213ff149922399dfc",
+        "prngTraceHash": "362b1c00db742049b38b9bae0c6d9ba427c1c5217fce2fd7e53906e290e5c3e4",
+        "drawCount": 5601
+      },
+      "full": {
+        "resultHash": "b53ba4726a66610c17abbc9ddb31ee2bdc1178be0dddb9c213ff149922399dfc",
+        "prngTraceHash": "362b1c00db742049b38b9bae0c6d9ba427c1c5217fce2fd7e53906e290e5c3e4",
+        "drawCount": 5601
+      }
+    },
+    {
+      "gameId": "golden-059",
+      "seed": 204,
+      "category": "TACTICS",
+      "description": "Tactics: Slow tempo (0.90) with positive 3pt bias (0.10)",
+      "periods": 4,
+      "homeScore": 114,
+      "awayScore": 115,
+      "stats": {
+        "resultHash": "1d06ba6518e96fe1890b9d2c37cdf8e3937ae2ef898bc2afe2d11302282108bd",
+        "prngTraceHash": "3dc32509ab14b11a8099e8ec51f77fbe020797dfc4d13ba79202b3b14f72f8d3",
+        "drawCount": 4468
+      },
+      "full": {
+        "resultHash": "1d06ba6518e96fe1890b9d2c37cdf8e3937ae2ef898bc2afe2d11302282108bd",
+        "prngTraceHash": "3dc32509ab14b11a8099e8ec51f77fbe020797dfc4d13ba79202b3b14f72f8d3",
+        "drawCount": 4468
+      }
+    },
+    {
+      "gameId": "golden-060",
+      "seed": 205,
+      "category": "TACTICS",
+      "description": "Tactics: Fast tempo (1.10) with negative 3pt bias (-0.10)",
+      "periods": 4,
+      "homeScore": 107,
+      "awayScore": 117,
+      "stats": {
+        "resultHash": "1e9faf0fa08b27c0d8e77a3816ae5f3da913136700ff73276a8b124be4019c9b",
+        "prngTraceHash": "6f1a0664864c62761b71523b34465cfe3b827c438808faa261047d1d81babe0d",
+        "drawCount": 5142
+      },
+      "full": {
+        "resultHash": "1e9faf0fa08b27c0d8e77a3816ae5f3da913136700ff73276a8b124be4019c9b",
+        "prngTraceHash": "6f1a0664864c62761b71523b34465cfe3b827c438808faa261047d1d81babe0d",
+        "drawCount": 5142
+      }
+    }
+  ]
+}

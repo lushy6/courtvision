@@ -1,0 +1,13 @@
+{
+ "schemaVersion": 1,
+ "throughSeason": 2025,
+ "players": {},
+ "missing": [],
+ "calibration": {
+  "threshold": 20,
+  "tiebreakScore": 19,
+  "tiebreakRequiresChampionship": true,
+  "honorees": [],
+  "examples": []
+ }
+}

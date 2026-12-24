@@ -1,0 +1,29 @@
+{
+  "name": "@nba/web",
+  "private": true,
+  "version": "0.0.0",
+  "description": "NBA Manager UI (Next.js App Router). M1: read-only Roster, Player, Cap Sheet, League screens.",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 3000",
+    "build": "next build",
+    "start": "next start -p 3000",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "smoke": "node scripts/smoke.mjs",
+    "media": "node scripts/fetch-media.mjs"
+  },
+  "dependencies": {
+    "@nba/engine": "0.0.0",
+    "@nba/server": "0.0.0",
+    "@tailwindcss/postcss": "^4.3.3",
+    "next": "^16.4.6",
+    "postcss": "^8.5.32",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0"
+  }
+}

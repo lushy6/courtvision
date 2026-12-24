@@ -1,0 +1,32 @@
+node_modules/
+dist/
+coverage/
+.next/
+apps/web/next-env.d.ts
+apps/desktop/build/
+artifacts/
+/scripts/__pycache__/
+*.tsbuildinfo
+saves/
+*.nbasave
+.env*
+.DS_Store
+data/raw/
+data/league-*.json
+!data/league-2026-27.json
+data/schedule-*.json
+data/results-*.json
+data/quickstart-*.sqlite
+
+# Downloaded player headshots / team logos (npm run media -w @nba/web)
+apps/web/public/media/
+
+.superpowers/
+
+/target
+
+
+# Local databases
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm

@@ -1,0 +1,25 @@
+{
+  "name": "@nba/league-import",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Builds data/league-2026-27.json from public sources (MASTER_SPEC §9.1). Personal use only.",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./picks": "./src/picks.ts",
+    "./schedule": "./src/schedule.ts"
+  },
+  "scripts": {
+    "import": "tsx src/cli.ts",
+    "fit-impact": "tsx src/fit/impact.ts",
+    "schedule": "tsx src/scheduleCli.ts",
+    "results": "tsx src/resultsCli.ts"
+  },
+  "dependencies": {
+    "@nba/cba": "0.0.0",
+    "@nba/core": "0.0.0",
+    "node-html-parser": "^9.0.6",
+    "@nba/schema": "0.0.0"
+  }
+}

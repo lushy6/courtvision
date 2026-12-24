@@ -1,0 +1,3081 @@
+{
+ "schemaVersion": 1,
+ "baselineVersion": "nba-history-2025-26.v1",
+ "throughSeason": 2025,
+ "cutoffDate": "2026-06-30",
+ "seasonKey": "START_YEAR",
+ "competition": "NBA_BAA",
+ "conferenceTitlePolicy": "None.",
+ "sources": {
+  "fictional": {
+   "url": "https://example.com/fictional",
+   "title": "Invented league data",
+   "retrievedOn": "2026-12-24",
+   "kind": "PUBLIC_SECONDARY"
+  }
+ },
+ "leagueRestrictions": [],
+ "grandfatheringPolicy": "None.",
+ "franchises": [
+  {
+   "teamId": "ATL",
+   "name": "ATL",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "ATL"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "BKN",
+   "name": "BKN",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "BKN"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "BOS",
+   "name": "BOS",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "BOS"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "CHA",
+   "name": "CHA",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "CHA"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "CHI",
+   "name": "CHI",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "CHI"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "CLE",
+   "name": "CLE",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "CLE"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "DAL",
+   "name": "DAL",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "DAL"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "DEN",
+   "name": "DEN",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "DEN"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "DET",
+   "name": "DET",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "DET"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "GSW",
+   "name": "GSW",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "GSW"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "HOU",
+   "name": "HOU",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "HOU"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "IND",
+   "name": "IND",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "IND"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "LAC",
+   "name": "LAC",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "LAC"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "LAL",
+   "name": "LAL",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "LAL"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "MEM",
+   "name": "MEM",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "MEM"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "MIA",
+   "name": "MIA",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "MIA"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "MIL",
+   "name": "MIL",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "MIL"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "MIN",
+   "name": "MIN",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "MIN"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "NOP",
+   "name": "NOP",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "NOP"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "NYK",
+   "name": "NYK",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "NYK"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "OKC",
+   "name": "OKC",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "OKC"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "ORL",
+   "name": "ORL",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "ORL"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "PHI",
+   "name": "PHI",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "PHI"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "PHX",
+   "name": "PHX",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "PHX"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "POR",
+   "name": "POR",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "POR"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "SAC",
+   "name": "SAC",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "SAC"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "SAS",
+   "name": "SAS",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "SAS"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "TOR",
+   "name": "TOR",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "TOR"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "UTA",
+   "name": "UTA",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "UTA"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  },
+  {
+   "teamId": "WAS",
+   "name": "WAS",
+   "lineage": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "names": [
+     "WAS"
+    ],
+    "excluded": [],
+    "policy": "Invented."
+   },
+   "championships": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "finalsAppearances": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "conferenceTitles": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "value": 0,
+    "seasons": []
+   },
+   "allTimeTotals": {
+    "points": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "rebounds": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "assists": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "steals": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    },
+    "blocks": {
+     "status": "UNAVAILABLE",
+     "throughSeason": 2025,
+     "sourceRefs": [],
+     "reason": "The fictional league has no prior records."
+    }
+   },
+   "rateRecords": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "bestRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "worstRecord": {
+    "status": "UNAVAILABLE",
+    "throughSeason": 2025,
+    "sourceRefs": [],
+    "reason": "The fictional league has no prior records."
+   },
+   "retiredJerseys": {
+    "status": "VERIFIED",
+    "throughSeason": 2025,
+    "sourceRefs": [
+     "fictional"
+    ],
+    "entries": []
+   },
+   "announcedJerseys": []
+  }
+ ]
+}

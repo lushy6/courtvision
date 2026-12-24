@@ -1,0 +1,9 @@
+{
+  "name": "@nba/calibrate",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic M2 simulation diagnostics against the research targets",
+  "scripts": { "run": "tsx src/cli.ts" },
+  "dependencies": { "@nba/core": "0.0.0", "@nba/engine": "0.0.0", "@nba/server": "0.0.0", "@nba/schema": "0.0.0", "@nba/league-import": "0.0.0" }
+}

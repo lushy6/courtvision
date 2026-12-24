@@ -1,0 +1,4 @@
+{
+  "comment": "Reviewed CSV-name to player-id resolutions for ambiguous or unmatched BoxScore Lab rows (spec section 8.1). Append only after reviewing the ambiguity; an empty list means nothing required manual resolution.",
+  "entries": []
+}

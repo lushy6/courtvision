@@ -1,0 +1,33 @@
+{
+  "name": "nba-manager",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Deep-simulation NBA General Manager & Head Coach game (see docs/MASTER_SPEC.md)",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "tools/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": "^22.12.0 || ^24.0.0 || >=26.0.0"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "verify:dataset": "node scripts/verify-dataset.mjs",
+    "test:watch": "vitest",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "server": "npm run start -w @nba/server",
+    "desktop": "npm run start -w @nba/desktop",
+    "desktop:build": "npm run build -w @nba/desktop",
+    "desktop:package": "npm run package -w @nba/desktop",
+    "league": "tsx tools/league-import/src/fictional.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.7.2",
+    "vite": "^8.3.5",
+    "vitest": "^5.1.0"
+  }
+}

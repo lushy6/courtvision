@@ -1,0 +1,23 @@
+{
+  "name": "@nba/desktop",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Standalone Windows CourtVision application",
+  "type": "module",
+  "scripts": {
+    "build": "npm run build -w @nba/web && node scripts/build.mjs",
+    "start": "electron build",
+    "package": "npm run build && node scripts/package.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@nba/schema": "0.0.0",
+    "@nba/server": "0.0.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.0",
+    "electron": "^45.2.1",
+    "esbuild": "^0.28.2"
+  }
+}
